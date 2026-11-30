@@ -1,6 +1,6 @@
 cask "wispers" do
-  version "0.4.0"
-  sha256 "2a16f050fe69531001737880019bd695f1b68ef79d1d1318e9c4d69c934180ca"
+  version "0.4.1"
+  sha256 "cc8c7ed2ca108ca58dbcb355db92f8cb1918a5b649b9eecb80d56150c3ea9a51"
 
   url "https://github.com/LucasUltremare/homebrew-wispers/releases/download/v#{version}/Wispers-#{version}-arm64-mac.zip"
   name "Wispers"
